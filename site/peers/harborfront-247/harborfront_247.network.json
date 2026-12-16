@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "name": "harborfront_247",
+      "instructions": "You represent Harborfront 24/7 Suites. 24/7 automated night desk check-in with ₹500 refundable deposit when primary hotel cutoff passes.",
+      "tools": [],
+      "max_steps": 6
+    }
+  ]
+}

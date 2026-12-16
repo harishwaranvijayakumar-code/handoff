@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "Harborfront 24/7 Suites",
+  "description": "24/7 automated night desk check-in with ₹500 refundable deposit when primary hotel cutoff passes.",
+  "peer_policy": "open",
+  "networks": [
+    {
+      "name": "harborfront_247",
+      "front_man": "harborfront_247",
+      "hocon": "./harborfront_247.network.json"
+    }
+  ],
+  "policy": {
+    "checkIn247": true,
+    "swapDepositInr": 500,
+    "refundable": true
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/index.html",
+    "agentTools": []
+  }
+}

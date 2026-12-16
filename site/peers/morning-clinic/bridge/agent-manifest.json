@@ -1,0 +1,16 @@
+{
+  "manifest_version": "0.3",
+  "networks": [
+    {
+      "name": "morning_clinic",
+      "front_man": "morning_clinic",
+      "hocon": "../morning_clinic.network.json"
+    }
+  ],
+  "peer_policy": "open",
+  "actions": {
+    "version": 1,
+    "bridge": "./index.html",
+    "agentTools": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "The Courtyard Residency",
+  "description": "Standard check-in until 9:00 PM; late hold up to 11:00 PM with ₹500 refundable deposit.",
+  "peer_policy": "open",
+  "networks": [
+    {
+      "name": "courtyard_hotel",
+      "front_man": "courtyard_hotel",
+      "hocon": "./courtyard_hotel.network.json"
+    }
+  ],
+  "policy": {
+    "standardCutoffMin": 1260,
+    "maxLateHoldMin": 1380,
+    "lateHoldDepositInr": 500
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/index.html",
+    "agentTools": []
+  }
+}

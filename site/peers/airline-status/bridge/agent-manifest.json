@@ -1,0 +1,16 @@
+{
+  "manifest_version": "0.3",
+  "networks": [
+    {
+      "name": "airline_status",
+      "front_man": "airline_status",
+      "hocon": "../airline_status.network.json"
+    }
+  ],
+  "peer_policy": "open",
+  "actions": {
+    "version": 1,
+    "bridge": "./index.html",
+    "agentTools": []
+  }
+}

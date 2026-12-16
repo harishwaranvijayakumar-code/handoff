@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "name": "morning_clinic",
+      "instructions": "You represent Dr. Rao Health & Dental Clinic. Free same-day shift from 9:00 AM to 11:00 AM when overnight buffer falls under 11.5 hours.",
+      "tools": [],
+      "max_steps": 6
+    }
+  ]
+}

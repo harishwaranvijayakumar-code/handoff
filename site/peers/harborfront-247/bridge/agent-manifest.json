@@ -1,0 +1,16 @@
+{
+  "manifest_version": "0.3",
+  "networks": [
+    {
+      "name": "harborfront_247",
+      "front_man": "harborfront_247",
+      "hocon": "../harborfront_247.network.json"
+    }
+  ],
+  "peer_policy": "open",
+  "actions": {
+    "version": 1,
+    "bridge": "./index.html",
+    "agentTools": []
+  }
+}

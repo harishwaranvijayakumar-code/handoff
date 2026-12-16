@@ -1,0 +1,7 @@
+{
+  "airline_status": "./peers/airline-status/airline_status",
+  "airport_cab": "./peers/airport-cab/airport_cab",
+  "courtyard_hotel": "./peers/courtyard-hotel/courtyard_hotel",
+  "morning_clinic": "./peers/morning-clinic/morning_clinic",
+  "harborfront_247": "./peers/harborfront-247/harborfront_247"
+}

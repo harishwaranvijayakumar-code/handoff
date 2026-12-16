@@ -1,0 +1,11 @@
+{
+  "name": "handoff-agentic-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup-peers.mjs && node scripts/sync-sdk.mjs",
+    "test": "npm run setup && node --test packages/handoff/test/handoff.test.js",
+    "serve": "node scripts/serve-cors.mjs"
+  }
+}

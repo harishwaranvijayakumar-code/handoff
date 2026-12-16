@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Handoff — One-Tap Travel & Schedule Domino Re-Router</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Atmospheric Strip + Floating Pill Navbar -->
+  <div class="top-atmosphere">
+    <header class="nav-pill">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand-word">handoff</span>
+      </a>
+
+      <button id="btn-quick-toggle" class="mode-switch" type="button" title="Toggle demo delay">
+        <span class="mode-track"><span class="mode-thumb"></span></span>
+        <span id="mode-switch-text">On Schedule</span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workbench">Re-Router</a>
+        <a href="#peers">5 Peer Sites</a>
+        <a href="#features">How It Works</a>
+        <button id="btn-inspect-manifest" class="nav-link-btn" type="button">Manifest</button>
+      </nav>
+
+      <div class="nav-cta-group">
+        <button id="btn-otari-modal" class="btn btn-otari" type="button">
+          <span id="otari-dot" class="otari-dot"></span>
+          <span id="otari-label">Otari Ready</span>
+        </button>
+        <a href="#workbench" class="btn btn-tangerine btn-sm">Re-route now</a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- Asymmetric Split Hero -->
+    <section class="hero-split">
+      <div class="hero-apricot">
+        <h1>One delay shouldn't break four bookings</h1>
+        <p>
+          Tell Handoff how late you're running. Your browser agent negotiates across independent peer websites via live action bridges—shifting timings, auto-swapping broken cutoffs, and saving penalty fees before you approve.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#workbench" class="btn btn-tangerine">Try live re-router</a>
+          <button id="btn-hero-demo" class="btn btn-espresso-outline" type="button">Simulate +2h flight delay</button>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="640" height="480" fill="#176B73"/>
+          <polygon points="360,0 640,0 640,480 180,480" fill="#237F87"/>
+          <polygon points="450,0 640,0 640,340 310,340" fill="#A9D6CE"/>
+          <rect x="470" y="34" width="126" height="270" rx="6" fill="#FAF4EA"/>
+          <rect x="484" y="48" width="44" height="110" fill="#CBE7E2"/>
+          <rect x="538" y="48" width="44" height="110" fill="#CBE7E2"/>
+          <rect x="484" y="170" width="44" height="118" fill="#CBE7E2"/>
+          <rect x="538" y="170" width="44" height="118" fill="#CBE7E2"/>
+          <rect x="190" y="96" width="96" height="116" rx="4" fill="#F8E5CC"/>
+          <rect x="202" y="108" width="72" height="92" fill="#2B8A92"/>
+          <circle cx="250" cy="134" r="14" fill="#FF7A2F"/>
+          <path d="M202 180 L232 152 L254 172 L274 156 L274 200 L202 200 Z" fill="#134E54"/>
+          <rect x="0" y="395" width="640" height="85" fill="#134B52"/>
+          <rect x="330" y="395" width="310" height="85" fill="#E99B54"/>
+          <rect x="92" y="246" width="138" height="112" rx="18" fill="#FF6B2B"/>
+          <rect x="76" y="294" width="170" height="68" rx="14" fill="#FF5A1F"/>
+          <rect x="106" y="362" width="10" height="44" fill="#1B0F08"/>
+          <rect x="206" y="362" width="10" height="44" fill="#1B0F08"/>
+          <rect x="286" y="268" width="142" height="94" rx="8" fill="#FAF4EA"/>
+          <line x1="310" y1="268" x2="310" y2="362" stroke="#D7C8B6" stroke-width="4"/>
+          <line x1="334" y1="268" x2="334" y2="362" stroke="#D7C8B6" stroke-width="4"/>
+          <line x1="358" y1="268" x2="358" y2="362" stroke="#D7C8B6" stroke-width="4"/>
+          <line x1="382" y1="268" x2="382" y2="362" stroke="#D7C8B6" stroke-width="4"/>
+          <line x1="406" y1="268" x2="406" y2="362" stroke="#D7C8B6" stroke-width="4"/>
+          <rect x="304" y="362" width="8" height="42" fill="#1B0F08"/>
+          <rect x="404" y="362" width="8" height="42" fill="#1B0F08"/>
+          <circle cx="515" cy="368" r="36" fill="#FF5A1F"/>
+          <path d="M501 368 L511 378 L531 356" stroke="#FAF4EA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3-Column Metric Strip -->
+    <section class="shell section-pad">
+      <div class="stat-grid">
+        <article class="stat-card">
+          <div class="stat-num">5</div>
+          <p class="stat-desc">Independent Open Agentic peer websites linked via live <code>postMessage</code> bridges</p>
+        </article>
+        <article class="stat-card">
+          <div id="stat-saved" class="stat-num">₹1,950</div>
+          <p class="stat-desc">Average penalty fees saved per disruption through automatic grace-window shifts</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-num">100%</div>
+          <p class="stat-desc">Explicit human approval gate before committing irreversible booking changes</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Connected Peer Sites Trust Strip -->
+    <section id="peers" class="shell trust-section">
+      <h2 class="section-center-title">Connected to providers you rely on</h2>
+      <div id="trust-logo-row" class="trust-grid"></div>
+      <div class="trust-caption">
+        Open Agentic Web <strong>MVP Profile 0.3</strong> · Click any provider tile to inspect its live <code>agent-manifest.json</code>
+      </div>
+    </section>
+
+    <!-- Live Interactive Domino Re-Router Workbench -->
+    <section id="workbench" class="shell section-pad">
+      <div class="editorial-intro">
+        <h2>A new era of stress-free handoffs</h2>
+        <p>
+          Switch between three real-world journeys, trigger a delay (including a 3.5-hour cutoff breach that auto-swaps to a 24/7 partner), and commit your updated timeline with persistent confirmation receipts.
+        </p>
+      </div>
+
+      <div class="workbench-card">
+        <!-- Scenario Switcher Bar -->
+        <div class="scenario-bar">
+          <div>
+            <span class="scenario-kicker">CHOOSE JOURNEY</span>
+            <div id="scenario-pills" class="scenario-pills"></div>
+          </div>
+          <div id="scenario-tagline" class="scenario-tagline"></div>
+        </div>
+
+        <!-- Disruption Trigger Toolbar -->
+        <div class="trigger-toolbar">
+          <div id="preset-row" class="preset-row"></div>
+
+          <form id="custom-delay-form" class="delay-form">
+            <input
+              id="custom-prompt"
+              type="text"
+              placeholder="Or type: My flight is delayed 90 mins, fix my evening..."
+              aria-label="Describe your schedule delay"
+            />
+            <button class="btn btn-espresso" type="submit">Re-route</button>
+          </form>
+        </div>
+
+        <div id="agent-banner" class="agent-banner hidden"></div>
+        <div id="otari-trace" class="otari-trace hidden"></div>
+
+        <div class="workbench-grid">
+          <!-- Left: Connected Peer Websites -->
+          <div class="wb-col">
+            <div class="wb-col-head">
+              <div>
+                <h3>Connected Booking Sites</h3>
+                <p>Live bridge RPC &amp; published policies per peer</p>
+              </div>
+              <button id="btn-reset" class="btn btn-link" type="button">Reset journey</button>
+            </div>
+            <div id="peer-list" class="stack-list"></div>
+          </div>
+
+          <!-- Right: Before vs After Domino Timeline -->
+          <div class="wb-col">
+            <div class="wb-col-head">
+              <div>
+                <h3>Updated Schedule Timeline</h3>
+                <p id="timeline-subtitle">All 4 bookings currently on schedule</p>
+              </div>
+              <span id="status-pill" class="badge badge-sage">On Schedule</span>
+            </div>
+
+            <div id="timeline-list" class="stack-list"></div>
+
+            <!-- Unified Rebooking Pass (Shown after confirmation) -->
+            <div id="rebooking-pass" class="rebooking-pass hidden"></div>
+
+            <div class="commit-footer">
+              <div>
+                <div class="commit-label">NET EXTRA COST · PENALTIES SAVED</div>
+                <div class="commit-metrics">
+                  <span id="total-cost" class="commit-amount">₹0</span>
+                  <span id="saved-pill" class="badge badge-sage hidden">Saved ₹0</span>
+                </div>
+                <div id="cost-note" class="commit-sub">Select a delay above to preview domino updates</div>
+              </div>
+              <button id="btn-approve" class="btn btn-tangerine btn-lg" type="button" disabled>
+                Approve &amp; apply all updates
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Alternating Illustrated Editorial Feature Rows -->
+    <section id="features" class="shell section-pad">
+      <div class="zigzag-stack">
+        <div class="zigzag-row">
+          <div class="zigzag-art">
+            <svg viewBox="0 0 560 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="560" height="360" fill="#186E76"/>
+              <rect x="0" y="0" width="120" height="360" fill="#E3974F"/>
+              <rect x="148" y="24" width="380" height="270" rx="6" fill="#FAF4EA"/>
+              <rect x="164" y="40" width="168" height="238" fill="#BCE0DA"/>
+              <rect x="344" y="40" width="168" height="238" fill="#BCE0DA"/>
+              <rect x="0" y="294" width="560" height="66" fill="#124A50"/>
+              <rect x="180" y="186" width="246" height="82" rx="18" fill="#95C9C1"/>
+              <rect x="166" y="220" width="274" height="54" rx="12" fill="#7AB6AD"/>
+              <ellipse cx="300" cy="216" rx="34" ry="12" fill="#FF7A2F"/>
+              <circle cx="328" cy="211" r="9" fill="#FF7A2F"/>
+              <rect x="192" y="274" width="8" height="28" fill="#1B0F08"/>
+              <rect x="408" y="274" width="8" height="28" fill="#1B0F08"/>
+            </svg>
+          </div>
+          <div class="zigzag-card">
+            <h3>A seamless journey</h3>
+            <p>
+              From runway touchdown to hotel keycard, Handoff propagates every minute of delay downstream via live peer action bridges—no phone tag, no frantic app switching, and no dropped reservations.
+            </p>
+          </div>
+        </div>
+
+        <div class="zigzag-row zigzag-reverse">
+          <div class="zigzag-card">
+            <h3>Autonomous 24/7 cutoff rescue</h3>
+            <p>
+              When a severe storm pushes arrival past a hotel's midnight desk cutoff, Handoff automatically discovers our 5th backup peer—Harborfront 24/7 Suites—and swaps your room with zero penalty.
+            </p>
+          </div>
+          <div class="zigzag-art">
+            <svg viewBox="0 0 560 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="560" height="360" fill="#176B73"/>
+              <rect x="260" y="0" width="300" height="360" fill="#FF6B2B"/>
+              <rect x="296" y="54" width="110" height="126" rx="4" fill="#FAF4EA"/>
+              <rect x="306" y="64" width="42" height="106" fill="#A9D6CE"/>
+              <rect x="354" y="64" width="42" height="106" fill="#A9D6CE"/>
+              <rect x="424" y="54" width="104" height="248" rx="4" fill="#186E76"/>
+              <rect x="436" y="68" width="80" height="110" fill="#A9D6CE"/>
+              <rect x="0" y="302" width="560" height="58" fill="#CBE7E2"/>
+              <circle cx="130" cy="240" r="64" fill="#124A50"/>
+              <circle cx="195" cy="256" r="52" fill="#185B62"/>
+              <rect x="296" y="232" width="96" height="68" rx="6" fill="#FAF4EA"/>
+              <circle cx="336" cy="266" r="22" fill="#1B0F08"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="zigzag-row">
+          <div class="zigzag-art">
+            <svg viewBox="0 0 560 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="560" height="360" fill="#186E76"/>
+              <rect x="130" y="0" width="340" height="284" fill="#A9D6CE"/>
+              <polygon points="40,360 150,284 440,284 530,360" fill="#F2A45A"/>
+              <rect x="255" y="136" width="174" height="90" rx="12" fill="#9A8F66"/>
+              <rect x="166" y="56" width="30" height="190" rx="12" fill="#FAF4EA"/>
+              <rect x="204" y="56" width="30" height="190" rx="12" fill="#FAF4EA"/>
+              <path d="M168 246 L160 286 L188 286 L192 246 Z" fill="#FF6B2B"/>
+              <path d="M206 246 L212 286 L242 286 L232 246 Z" fill="#FF6B2B"/>
+            </svg>
+          </div>
+          <div class="zigzag-card">
+            <h3>Built on @open-agentic/handoff</h3>
+            <p>
+              Powered by our reusable open-source SDK combining deterministic constraint propagation, browser-native <code>postMessage</code> bridge RPC, and Mozilla Otari tool-calling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "What's next?" Dual Action Cards -->
+    <section class="shell section-pad">
+      <h2 class="whats-next-title">What's next?</h2>
+      <div class="next-grid">
+        <article class="next-card next-apricot">
+          <div class="next-tag">
+            <span class="mini-square orange"></span>
+            <span>Test 24/7 cutoff rescue</span>
+          </div>
+          <p>
+            Trigger a 3.5-hour storm delay to watch Handoff detect a broken hotel check-in cutoff and automatically swap to Harborfront 24/7 Suites.
+          </p>
+          <button id="btn-next-demo" class="btn btn-white-pill" type="button">Run +3.5h storm rescue</button>
+        </article>
+
+        <article class="next-card next-espresso">
+          <div class="next-tag">
+            <span class="mini-square orange"></span>
+            <span>Connect Mozilla Otari</span>
+          </div>
+          <p>
+            Run instant Zero-Key Smart Mode out of the box, or plug in your Mozilla Otari API key for live tool-calling agent orchestration.
+          </p>
+          <button id="btn-next-otari" class="btn btn-white-pill" type="button">Configure Otari BYOK</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Warm Architectural Banner + Deep Espresso Footer -->
+  <div class="footer-roof" aria-hidden="true">
+    <svg viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="1440" height="220" fill="#A6441E"/>
+      <polygon points="0,0 520,0 380,220 0,220" fill="#3B2316"/>
+      <polygon points="480,0 920,0 840,220 380,220" fill="#B84F24"/>
+      <polygon points="880,0 1440,0 1440,220 820,220" fill="#9A3B17"/>
+      <rect x="610" y="42" width="120" height="178" fill="#FAF4EA"/>
+      <rect x="624" y="56" width="92" height="164" fill="#2A1A12"/>
+      <rect x="1030" y="42" width="120" height="178" fill="#FAF4EA"/>
+      <rect x="1044" y="56" width="92" height="164" fill="#2A1A12"/>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span class="brand-word">handoff</span>
+        </div>
+        <p class="footer-tagline">One delay shouldn't break four bookings.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <h4>Journeys</h4>
+          <a href="#workbench">Evening Flight Arrival</a>
+          <a href="#workbench">Intercity Train &amp; Pitch</a>
+          <a href="#workbench">Weekend Coastal Getaway</a>
+        </div>
+        <div>
+          <h4>5 Peer Sites</h4>
+          <a href="#peers">SkyLine Domestic Air</a>
+          <a href="#peers">MetroLink Airport Cabs</a>
+          <a href="#peers">The Courtyard Residency</a>
+          <a href="#peers">Harborfront 24/7 Suites</a>
+        </div>
+        <div>
+          <h4>Protocol</h4>
+          <a href="./agent-manifest.json" target="_blank" rel="noreferrer">agent-manifest.json</a>
+          <a href="./handoff_concierge.network.json" target="_blank" rel="noreferrer">network.json</a>
+          <a href="./links.json" target="_blank" rel="noreferrer">links.json</a>
+        </div>
+        <div>
+          <h4>Community SDK</h4>
+          <button id="btn-sdk-modal" class="footer-link-btn" type="button">@open-agentic/handoff</button>
+          <a href="https://otari.ai" target="_blank" rel="noreferrer">Mozilla Otari BYOK</a>
+          <a href="https://worldwideagenticweb.org" target="_blank" rel="noreferrer">MVP Profile 0.3</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="shell footer-bottom">
+      <span>© 2026 Handoff · Open Agentic Web Challenge</span>
+      <span>Reusable SDK: @open-agentic/handoff (MIT)</span>
+    </div>
+  </footer>
+
+  <!-- Irreversible Action Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3>Confirm schedule updates across peer bridges?</h3>
+      <p class="modal-desc">
+        Handoff will dispatch <code>peer_commit_shift</code> RPC calls to each connected website and lock in your updated booking references.
+      </p>
+      <div id="confirm-summary-list" class="confirm-list"></div>
+      <div class="modal-actions">
+        <button id="btn-cancel-confirm" class="btn btn-link" type="button">Cancel</button>
+        <button id="btn-finalize-confirm" class="btn btn-tangerine" type="button">Confirm &amp; commit all</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mozilla Otari BYOK Modal -->
+  <div id="otari-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3>Mozilla Otari AI Router (Optional BYOK)</h3>
+      <p class="modal-desc">
+        Your API key stays strictly in your browser's <code>localStorage</code> and is never shared with peer websites. When active, Otari executes a live tool-calling loop over <code>website_inspect_itinerary</code> and <code>website_propagate_delay</code>.
+      </p>
+      <label class="field">
+        <span>OpenAI-Compatible Base URL</span>
+        <input id="otari-url" type="text" value="https://api.otari.ai/api/v1" />
+      </label>
+      <label class="field">
+        <span>Model ID</span>
+        <input id="otari-model" type="text" value="alibaba/qwen3.8-flash" />
+      </label>
+      <label class="field">
+        <span>Mozilla Otari API Key (Optional)</span>
+        <input id="otari-key" type="password" placeholder="Paste Otari key for live tool-calling..." />
+      </label>
+      <div class="modal-actions">
+        <button id="btn-clear-otari" class="btn btn-link" type="button">Clear key</button>
+        <button id="btn-close-otari" class="btn btn-apricot" type="button">Cancel</button>
+        <button id="btn-save-otari" class="btn btn-tangerine" type="button">Save settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Manifest & SDK Inspector Modal -->
+  <div id="json-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-wide">
+      <div class="modal-head-row">
+        <h3 id="json-modal-title">agent-manifest.json</h3>
+        <button id="btn-close-json" class="btn btn-link" type="button">Close</button>
+      </div>
+      <pre id="json-modal-body" class="json-pre"></pre>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

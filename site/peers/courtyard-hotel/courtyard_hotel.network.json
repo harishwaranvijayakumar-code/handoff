@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "name": "courtyard_hotel",
+      "instructions": "You represent The Courtyard Residency. Standard check-in until 9:00 PM; late hold up to 11:00 PM with ₹500 refundable deposit.",
+      "tools": [],
+      "max_steps": 6
+    }
+  ]
+}

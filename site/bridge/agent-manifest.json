@@ -1,0 +1,16 @@
+{
+  "manifest_version": "0.3",
+  "networks": [
+    {
+      "name": "handoff_concierge",
+      "front_man": "handoff_concierge",
+      "hocon": "../handoff_concierge.network.json"
+    }
+  ],
+  "peer_policy": "open",
+  "actions": {
+    "version": 1,
+    "bridge": "./index.html",
+    "agentTools": []
+  }
+}

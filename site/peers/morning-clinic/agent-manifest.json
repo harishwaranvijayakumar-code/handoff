@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "Dr. Rao Health & Dental Clinic",
+  "description": "Free same-day shift from 9:00 AM to 11:00 AM when overnight buffer falls under 11.5 hours.",
+  "peer_policy": "open",
+  "networks": [
+    {
+      "name": "morning_clinic",
+      "front_man": "morning_clinic",
+      "hocon": "./morning_clinic.network.json"
+    }
+  ],
+  "policy": {
+    "minRestMinutes": 690,
+    "fallbackSlotMin": 660,
+    "rescheduleFeeInr": 0
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/index.html",
+    "agentTools": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "name": "airport_cab",
+      "instructions": "You represent MetroLink Airport Cabs. Free pickup shifts up to 150 minutes after scheduled flight arrival.",
+      "tools": [],
+      "max_steps": 6
+    }
+  ]
+}

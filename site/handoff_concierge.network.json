@@ -1,0 +1,18 @@
+{
+  "tools": [
+    {
+      "name": "handoff_concierge",
+      "instructions": "You are Handoff Concierge. Re-route connected bookings across airline, cab, hotel, clinic, and 24/7 backup websites in plain English when a delay occurs.",
+      "tools": [
+        "cascade_planner"
+      ],
+      "max_steps": 12
+    },
+    {
+      "name": "cascade_planner",
+      "instructions": "Calculate downstream arrival buffers, grace windows, 24/7 cutoff swaps, and exact rupee fee savings without jargon.",
+      "tools": [],
+      "max_steps": 8
+    }
+  ]
+}

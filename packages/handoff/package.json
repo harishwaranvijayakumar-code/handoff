@@ -1,0 +1,11 @@
+{
+  "name": "@open-agentic/handoff",
+  "version": "1.0.0",
+  "description": "Multi-site schedule domino propagation engine for Open Agentic Web MVP Profile 0.3.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "name": "airline_status",
+      "instructions": "You represent SkyLine Domestic Air. Live arrival feed & zero-fee delay status verification.",
+      "tools": [],
+      "max_steps": 6
+    }
+  ]
+}

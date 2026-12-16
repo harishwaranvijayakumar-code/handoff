@@ -1,0 +1,21 @@
+{
+  "manifest_version": "0.3",
+  "name": "SkyLine Domestic Air",
+  "description": "Live arrival feed & zero-fee delay status verification.",
+  "peer_policy": "open",
+  "networks": [
+    {
+      "name": "airline_status",
+      "front_man": "airline_status",
+      "hocon": "./airline_status.network.json"
+    }
+  ],
+  "policy": {
+    "freeRebooking": true
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/index.html",
+    "agentTools": []
+  }
+}

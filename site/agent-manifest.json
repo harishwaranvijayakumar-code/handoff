@@ -1,0 +1,66 @@
+{
+  "manifest_version": "0.3",
+  "name": "Handoff",
+  "description": "One-tap travel and schedule domino re-router across independent Open Agentic Websites.",
+  "peer_policy": "open",
+  "networks": [
+    {
+      "name": "handoff_concierge",
+      "front_man": "handoff_concierge",
+      "hocon": "./handoff_concierge.network.json"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/index.html",
+    "agentTools": [
+      {
+        "name": "website_inspect_itinerary",
+        "description": "Read connected bookings across airline, cab, hotel, clinic, and 24/7 backup sites.",
+        "kind": "read",
+        "parameters": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "website_propagate_delay",
+        "description": "Recalculate downstream times, backup swaps, and rupee fee waivers across peer sites.",
+        "kind": "write",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "delayMinutes": {
+              "type": "number"
+            },
+            "scenarioId": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "delayMinutes"
+          ]
+        }
+      },
+      {
+        "name": "website_commit_rebooking",
+        "description": "Commit confirmed schedule updates across all affected peer sites.",
+        "kind": "irreversible",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "delayMinutes": {
+              "type": "number"
+            },
+            "scenarioId": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "delayMinutes"
+          ]
+        }
+      }
+    ]
+  }
+}

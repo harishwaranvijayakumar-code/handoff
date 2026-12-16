@@ -1,0 +1,22 @@
+{
+  "manifest_version": "0.3",
+  "name": "MetroLink Airport Cabs",
+  "description": "Free pickup shifts up to 150 minutes after scheduled flight arrival.",
+  "peer_policy": "open",
+  "networks": [
+    {
+      "name": "airport_cab",
+      "front_man": "airport_cab",
+      "hocon": "./airport_cab.network.json"
+    }
+  ],
+  "policy": {
+    "freeGraceMinutes": 150,
+    "lateRescheduleFeeInr": 250
+  },
+  "actions": {
+    "version": 1,
+    "bridge": "./bridge/index.html",
+    "agentTools": []
+  }
+}
