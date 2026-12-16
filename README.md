@@ -1,4 +1,4 @@
-# Handoff · [Try Handoff Live](https://harishwaranvijayakumar-code.github.io/handoff/)
+# Handoff · [Try Handoff](https://harishwaranvijayakumar-code.github.io/handoff/)
 
 [![Spec Conformance](https://img.shields.io/badge/Open_Agentic_Web-MVP_Profile_0.3-ff5a1f)](https://worldwideagenticweb.org)
 [![Inference Router](https://img.shields.io/badge/BYOK-Mozilla_Otari-1b0f08)](https://otari.ai)
